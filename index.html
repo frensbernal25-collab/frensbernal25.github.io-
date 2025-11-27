@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html>
+  <!-- Inicia head -->
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="Aldo Efrén Bernal Soria">
+        <meta name="description" content="glosario">
+        <link rel="stylesheet" type="text/css" href="index.css">
+        <title>Estructura de Datos</title>
+        </head>
+        <!-- Termina head -->
+
+        <!-- Inicia body -->
+        <body>
+          <!-- Inicia header -->
+          <header class="header" style="position: relative;">
+            <img src="image/ITIID.png">
+            <h1>Estructura de Datos</h1>
+            </header>
+            <!-- Termina header -->
+            <!-- Inicia barra de navegacion -->
+             <nav class="barra">
+            <ul>
+                <li><a href="#U1">U1</a></li>
+                 <li><a href="#U2">U2</a></li>
+                <li><a href="#ARREGLOS">Arreglos</a></li>
+                <li><a href="#PILAS">Pilas</a></li>
+                <li><a href="#CSIMPLE">Cola Simple</a></li>
+                <li><a href="#CCIRCULAR">Cola Cirular</a></li>
+                <li><a href="#ARBOL">Arbol Binario</a></li>
+              </ul>
+            </nav>
+            <!-- Termina barra de navegacion -->
+
+            <!-- Inicia parrafo de introduccion -->
+          <div class="info_card" id="info_card">
+          <h2>Bienvenid@s</h2>
+          <p>Durante la unidad 1 y la unidad 2 del 4to cuatrimestre, se abordaron los conceptos sobre algunos temas de la asignatura de Estructura de Datos, conceptos como: Arreglos, Pilas, Colas, etc. En este glosario virtul se abordan los temas ya vistos asi como las actividades interactivas de lo que son: Colas, Pilas y Arboles.</p>
+          </div><br>
+          <hr class="Line">
+            <!-- Termina parrafo de introduccion -->
+
+          
+           <!-- Inicia parrafo de introduccion -->
+            <br>
+            <h1 class="ED" id="U1">Estructura de Datos U1</h1>
+            <div class="info_card" id="info_card">
+          <h2>Lineales</h2>
+          <p>los elementos están organizados en secuencia, uno tras otro (o por medio de enlaces) y hay un único “siguiente” (y a veces “anterior”). Suele ser representadas por:  "Arreglos", "Pilas", "Colas", "Listas".</p>
+          </div><br>
+          <div class="info_card" id="info_card">
+          <h2>No Lineales</h2>
+          <p>los elementos no están en una secuencia simple; pueden tener múltiples conexiones/desembocaduras. Son los elementos que ser organizan de forma jerarquica o en redes.</p>
+          </div><br>
+           <div class="info_card" id="info_card">
+          <h2>Estaticas</h2>
+          <p>tamaño fijo en tiempo de compilación; no pueden crecer o decrecer dinámicamente. Son colecciones de datos cuyo tamaño se fija y no puede modificarse durante la ejecución.</p>
+          </div><br>
+           <div class="info_card" id="info_card">
+          <h2>Dinamicas</h2>
+          <p>pueden crecer o reducirse durante la ejecución; usan memoria dinámica (heap) y punteros. Son colecciones de datos cuyo tamaño y estructura pueden cambiar durante la ejecucion de un programa, permitiendo flexibilidad para adptarse a los requisitos de los datos con el tiempo real.</p>
+          </div>
+            <!-- Termina parrafo de introduccion -->
+
+            <!-- Inicia Temas vistos en la primera unidad -->
+             
+    <div class="wrapper">
+        <div class="container">
+            <input type="radio" name="slide" id="c1" checked>
+            <label for="c1" class="card">
+                <div class="row">
+                    <div class="icon">1</div>
+                    <div class="description">
+                        <h4>Arreglos</h4>
+                        <p>Un arreglo es una estructura de datos que permite almacenar una colección de elementos del mismo tipo de dato, ubicados en posiciones consecutivas de memoria. Cada elemento se accede mediante un índice numérico que representa su posición.</p>
+                    </div>
+                </div>
+            </label>
+            <input type="radio" name="slide" id="c2" >
+            <label for="c2" class="card">
+                <div class="row">
+                    <div class="icon">2</div>
+                    <div class="description">
+                        <h4>Listas</h4>
+                        <p>Una lista enlazada es una estructura de datos formada por nodos, donde cada nodo contiene datos y un enlace (puntero o referencia) al siguiente nodo (y a veces al anterior).</p>
+                    </div>
+                </div>
+            </label>
+            <input type="radio" name="slide" id="c3" >
+            <label for="c3" class="card">
+                <div class="row">
+                    <div class="icon">3</div>
+                    <div class="description">
+                        <h4>Pilas (Stack)</h4>
+                        <p>Una pila es una estructura de datos lineal que permite operaciones solo en un extremo llamado tope. - LIFO (Last In First Out)
+El último elemento agregado es el primero en salir.</p>
+                    </div>H
+                </div>
+            </label>
+            <input type="radio" name="slide" id="c4" >
+            <label for="c4" class="card">
+                <div class="row">
+                    <div class="icon">4</div>
+                    <div class="description">
+                        <h4>Colas (Queue)</h4>
+                        <p>Una cola es una estructura de datos lineal que sigue el principio FIFO (First In First Out).</p>
+                    </div>
+                </div>
+            </label>
+            <input type="radio" name="slide" id="c5" >
+            <label for="c5" class="card">
+                <div class="row">
+                    <div class="icon">5</div>
+                    <div class="description">
+                        <h4>Arboles</h4>
+                        <p>Un árbol es una estructura de datos jerárquica compuesta por nodos y conexiones (ramas). - Partes: Raíz, Padre, Hijos, Hojas, Altura, Nivel</p>
+                    </div>
+                </div>
+            </label>
+            <input type="radio" name="slide" id="c6" checked>
+            <label for="c6" class="card">
+                <div class="row">
+                    <div class="icon">6</div>
+                    <div class="description">
+                        <h4>P (Puntero)</h4>
+                        <p>Un puntero es una variable que almacena direcciones de memoria en lugar de datos normales. P se suele usar como símbolo para representar un puntero.</p>
+                        <h4>*</h4>
+                        <p>Tiene dos funciones:<br> Declarar punteros. <br> Acceder al valor almacenado en una dirección de memoria.</p>
+                    </div>
+                </div>
+            </label>
+            <input type="radio" name="slide" id="c7" >
+            <label for="c7" class="card">
+                <div class="row">
+                    <div class="icon">7</div>
+                    <div class="description">
+                        <h4>-> (Flecha)</h4>
+                        <p>Se utiliza para acceder a campos dentro de una estructura cuando se usa un puntero.</p>
+                        <h4>NULL</h4>
+                        <p>Representa un puntero que no apunta a ninguna dirección válida.</p>
+                    </div>
+                </div>
+            </label>
+            <input type="radio" name="slide" id="c8" >
+            <label for="c8" class="card">
+                <div class="row">
+                    <div class="icon">8</div>
+                    <div class="description">
+                        <h4>EMPTY</h4>
+                        <p>Es una condición que indica si una estructura no contiene elementos.</p>
+                        <h4>DELETE</h4>
+                        <p>Se usa para liberar memoria asignada dinámicamente.</p>
+                    </div>
+                </div>
+            </label>
+        </div>
+    </div>
+            <!-- Termina Temas vistos en la primera unidad -->
+             <hr class="Line">
+
+             <!-- Inicia seccion de arreglos -->
+              <div class="info_card" id="info_card">
+          <h2 id="ARREGLOS">Arreglos</h2>
+          <p>Un arreglo (array) es una estructura de datos que permite almacenar varios valores del mismo tipo bajo un solo nombre de variable, organizados en posiciones consecutivas de memoria.
+Cada valor se identifica mediante un índice, el cual indica la posición del dato dentro del arreglo. Existen tres tipos de arreglos: 1D (Unidimensionales), 2D (Bidimensionales), 3D (Tridimensionales).</p>
+          </div><br>
+
+               <table class="main-table">
+              <tbody>
+                <tr>
+                  <td>Unidimensional</td>
+                  <td>Un arreglo unidimensional es una estructura de datos que almacena una colección ordenada de elementos del mismo tipo (como números o caracteres) bajo un único nombre. Cada elemento se accede a través de un índice numérico que indica su posición, similar a un cajón en una fila. Se puede imaginar como una fila o lista de elementos. <br><br> Declaracion: <br> int[] Num</td>
+                  <td><img src="image/uni.png"></td>
+                </tr>
+                <tr>
+                  <td>Bidimensional</td>
+                  <td>Un arreglo bidimensional es una estructura de datos que organiza elementos en filas y columnas, similar a una tabla o matriz, donde cada elemento se accede mediante dos índices: el de su fila y el de su columna. <br><br> Declaracion: <br> int[] Num [1],[2]</td>
+                  <td><img src="image/bi.png"></td>
+                </tr>
+                <tr>
+                  <td>Tridimensional</td>
+                  <td>Un arreglo tridimensional es una estructura de datos que va más allá de una simple lista (unidimensional) o una tabla (bidimensional), ya que utiliza tres índices para organizar los datos, permitiendo representar información con tres dimensiones como largo, alto y profundidad. <br><br> Declaracion: <br> int[] Num [1],[2],[3]</td>
+                  <td><img src="image/tri.png"></td>
+                </tr>
+              </tbody>
+            </table>
+             <!-- Termina -->
+              <hr class="Line">
+
+
+
+
+            <!-- Inicia apartado de pilas -->
+
+            <h1 class="ED" id="U2">Estructura de Datos U2</h1>
+
+            <div class="info_card" id="info_card">
+          <h2 id="PILAS">Pila (stack)</h2>
+          <p>Una pila (stack) es una estructura de datos que guarda elementos uno encima de otro, como si fueran objetos apilados.<br> LIFO — Last In, First Out
+El último en entrar es el primero en salir. <br></p>
+<h3>Dale agua a la planta, mucha agua la hará enojar. Poca agua la hará enojar.</h3>
+          </div><br>
+
+<div id="juego">
+
+  <div id="zonaVaso">
+      <div id="personaje" class="idle"></div>
+      <div id="vaso">
+        <div id="agua"></div>
+      </div>
+  </div>
+
+  <div id="controles">
+      <input type="number" id="numeroInput" placeholder="Ingresa número">
+      <button id="btnAG">Agregar Agua</button>
+      <button id="btnQU">Quitar Agua</button>
+      <p id="topeTexto" style="color: #0381a1; font-weight:bold; margin-top:15px;">El tope de la pila es: </p>
+  </div>
+
+</div>
+            <!-- Termina apartado de pilas -->
+
+
+            <hr class="Line">
+
+          <!-- Inicia colas -->
+           <div class="info_card" id="info_card">
+          <h2 id="CSIMPLE">Cola simple (FIFO)</h2>
+          <p>estructura de datos donde el primer elemento que entra es el primero en salir — FIFO (First In, First Out).<br></p>
+          </div><br>
+          <!-- cola simple -->
+           <div class="c_simple">
+                <div class="controls">
+                 <input type="text" id="valor" placeholder="Valor a encolar" />
+                 <button id="encolar">Encolar</button>
+                 <button id="desencolar">Desencolar</button>
+                 <button id="vaciar">Vaciar</button>
+                 </div>
+                     <div class="container" id="queue"></div>
+              </div>
+  <!-- termina cola simple -->
+
+  <hr class="Line">
+
+    <div class="c_circular">
+          <div class="info_card" id="info_card">
+          <h2 id="CCIRCULAR">Cola circular </h2>
+          <p>Una cola circular es una mejora de la cola simple que reutiliza el espacio libre cuando se eliminan elementos.
+           <br>El último elemento está conectado al primero, formando un círculo lógico.</p>
+          </div><br>
+
+  <!-- Inicia cola circular -->
+  <input type="text" id="valorCircular" placeholder="Valor a encolar">
+  <button id="enqueueCircular">Encolar</button>
+  <button id="dequeueCircular">Desencolar</button>
+  <button id="resetCircular">Vaciar</button>
+  <div id="queueCircular" class="queue-container"></div>
+  <p><b style="color: #0381a1;">Front:</b> <span id="frontIndex" style="color: #0381a1;">-</span> |
+     <b style="color: #0381a1;">Rear:</b> <span id="rearIndex" style="color: #0381a1;">-</span></p>
+   </div>
+  <!-- termina cola circular -->
+
+  <!-- Termina colas -->
+    <hr class="Line">
+
+  <!-- Inicia arboles -->
+    <div class="info_card" id="info_card">
+          <h2 id="ARBOL">Arbol Binario </h2>
+          <p>Los árboles binarios son una estructura de datos utilizada en programación y matemáticas para organizar información de forma jerárquica.</p>
+          </div><br>
+   <div class="panel">
+  <input type="number" id="value" placeholder="Ingresa valor">
+  <button onclick="insertNode()">Insertar</button>
+  <button onclick="clearTree()">Vaciar Árbol</button>
+
+
+  <div class="info">
+    <p><b>Rama (Raíz):</b> <span id="raiz">-</span></p>
+    <p><b>Padres:</b> <span id="padres">-</span></p>
+    <p><b>Hijos:</b> <span id="hijos">-</span></p>
+    <p><b>Hojas:</b> <span id="hojas">-</span></p>
+    <p><b>Niveles:</b> <span id="niveles">-</span></p>
+  </div>
+</div>
+
+<div id="tree-container">
+  <svg id="svg"></svg>
+</div>
+  <!-- Termina arboles -->
+
+
+          <footer class="footer">
+            <h3>Estructura de Datos</h3>
+            <h4> Mtra. Jannitzi Cardenas</h4> 
+            <h4> Almno. Aldo Efrén Bernal Soria</h4>
+            <h4> DSM-41</h4>
+            </footer>
+          <!-- Termina footer -->
+        </body>
+        <!-- Termina body -->
+         <script src="indexA.js"></script>
+         <script src="indexC.js"></script>
+         <script src="index.js"></script>
+</html>
+            
